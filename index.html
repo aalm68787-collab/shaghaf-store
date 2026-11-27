@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شغوف | متجر أزياء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#home" class="logo">شغوف</a>
+
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#shop">المتجر</a></li>
+                <li><a href="#categories">التصنيفات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart" id="cartButton" aria-label="فتح السلة">
+                <span class="cart-label">السلة</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <img src="Gemini_Generated_Image_5qzj5r5qzj5r5qzj.jpg" alt="داخل متجر شغوف مع عارض الأزياء الأزرق">
+            <div class="hero-content">
+                <h1>أزياء بشخصية مرحة</h1>
+                <p>إطلالات يومية مريحة وأنيقة، من الجينز إلى الملابس الرياضية.</p>
+                <a href="#shop" class="btn">تسوّق الآن</a>
+            </div>
+        </section>
+
+        <section class="section" id="categories">
+            <h2 class="section-title">التصنيفات</h2>
+            <div class="category-grid">
+                <button class="category-card" data-category="جينز">
+                    <img src="Gemini_Generated_Image_f7ri9af7ri9af7ri.jpg" alt="تصنيف الجينز">
+                    <span>جينز</span>
+                </button>
+                <button class="category-card" data-category="جاكيتات">
+                    <img src="Gemini_Generated_Image_ka9vs3ka9vs3ka9v.jpg" alt="تصنيف الجاكيتات">
+                    <span>جاكيتات</span>
+                </button>
+                <button class="category-card" data-category="رياضي">
+                    <img src="Gemini_Generated_Image_gvipmqgvipmqgvip.jpg" alt="تصنيف الملابس الرياضية">
+                    <span>رياضي</span>
+                </button>
+                <button class="category-card" data-category="كاجوال">
+                    <img src="Gemini_Generated_Image_lr0qc1lr0qc1lr0q.jpg" alt="تصنيف الكاجوال">
+                    <span>كاجوال</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="section" id="shop">
+            <h2 class="section-title">المتجر</h2>
+
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">الكل</button>
+                <button class="filter-btn" data-category="جينز">جينز</button>
+                <button class="filter-btn" data-category="جاكيتات">جاكيتات</button>
+                <button class="filter-btn" data-category="رياضي">رياضي</button>
+                <button class="filter-btn" data-category="كاجوال">كاجوال</button>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" data-id="1" data-price="85" data-category="جينز">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_f7ri9af7ri9af7ri.jpg" alt="جاكيت جينز مع سويتر رمادي وبنطال جينز داكن">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة الجينز الكلاسيكية</h3>
+                        <p>جاكيت جينز مع سويتر رمادي وبنطال جينز داكن</p>
+                        <div class="product-bottom">
+                            <span class="price">85 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="2" data-price="120" data-category="جاكيتات">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_ka9vs3ka9vs3ka9v.jpg" alt="جاكيت منفوخ أخضر مع هودي رمادي وبنطال جينز">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة الشتاء الدافئة</h3>
+                        <p>جاكيت منفوخ أخضر زيتي مع هودي رمادي وبنطال جينز</p>
+                        <div class="product-bottom">
+                            <span class="price">120 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="3" data-price="75" data-category="رياضي">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_gvipmqgvipmqgvip.jpg" alt="جاكيت رياضي كحلي مع سويتر رمادي وبنطال جوغر">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة رياضية أنيقة</h3>
+                        <p>جاكيت رياضي كحلي مع سويتر رمادي وبنطال جوغر</p>
+                        <div class="product-bottom">
+                            <span class="price">75 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="4" data-price="65" data-category="كاجوال">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_lr0qc1lr0qc1lr0q.jpg" alt="قميص كاروهات مع تيشيرت أسود وبنطال جينز">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة الكاروهات</h3>
+                        <p>قميص كاروهات مع تيشيرت أسود وبنطال جينز</p>
+                        <div class="product-bottom">
+                            <span class="price">65 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="5" data-price="90" data-category="جينز">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_6ykci76ykci76ykc.jpg" alt="جاكيت جينز مقطّع مع تيشيرت أسود وبنطال كارجو">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة الشارع</h3>
+                        <p>جاكيت جينز مقطّع مع تيشيرت أسود وبنطال كارجو</p>
+                        <div class="product-bottom">
+                            <span class="price">90 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="6" data-price="110" data-category="جاكيتات">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_x9tr0kx9tr0kx9tr.jpg" alt="جاكيت بومر زيتي مع قميص مخطط وبنطال كحلي">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة العمل العصرية</h3>
+                        <p>جاكيت بومر زيتي مع قميص مخطط وبنطال كحلي</p>
+                        <div class="product-bottom">
+                            <span class="price">110 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-id="7" data-price="95" data-category="رياضي">
+                    <div class="product-image">
+                        <img src="Gemini_Generated_Image_c8w3zfc8w3zfc8w3.jpg" alt="جاكيت رياضي أسود مع بنطال جوغر رمادي داكن">
+                    </div>
+                    <div class="product-info">
+                        <h3>إطلالة التمرين</h3>
+                        <p>جاكيت رياضي أسود مع بنطال جوغر رمادي داكن</p>
+                        <div class="product-bottom">
+                            <span class="price">95 $</span>
+                            <button class="add-btn">أضف إلى السلة</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p>عندك سؤال عن مقاس أو طلب؟ اكتب لنا وبنرد عليك بأقرب وقت.</p>
+                    <p>البريد: info@shaghaf.com</p>
+                    <p>الهاتف: 0000 000 000</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" id="contactName" placeholder="الاسم" required>
+                    <input type="email" id="contactEmail" placeholder="البريد الإلكتروني" required>
+                    <textarea id="contactMessage" rows="4" placeholder="رسالتك" required></textarea>
+                    <button type="submit" class="btn">إرسال الرسالة</button>
+                    <p class="form-message" id="formMessage"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-logo">شغوف</div>
+        <ul class="footer-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#shop">المتجر</a></li>
+            <li><a href="#categories">التصنيفات</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+        <p class="copyright">© 2026 شغوف. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+        <div class="cart-header">
+            <h2>سلة التسوق</h2>
+            <button class="cart-close" id="cartClose" aria-label="إغلاق السلة">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <p class="cart-message" id="cartMessage"></p>
+            <div class="summary-row">
+                <span>عدد القطع</span>
+                <span id="cartItemsCount">0</span>
+            </div>
+            <div class="summary-row total-row">
+                <span>المجموع</span>
+                <span id="cartTotal">0 $</span>
+            </div>
+            <button class="btn checkout-btn" id="checkoutButton">إتمام الطلب</button>
+            <button class="clear-btn" id="clearCartButton">تفريغ السلة</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
